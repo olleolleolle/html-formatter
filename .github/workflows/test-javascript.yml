@@ -50,7 +50,7 @@ jobs:
       - run: npm run lint
         working-directory: javascript
       - name: Setup browsers
-        run: npx playwright install --with-deps
+        run: npx playwright install --with-deps --only-shell
       - name: Acceptance tests
         working-directory: javascript
         run: npm run acceptance
